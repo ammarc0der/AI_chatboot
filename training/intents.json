@@ -1,0 +1,290 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "السلام عليكم", "اهلا", "مرحبا", "صباح الخير", "ازيك",
+        "hi", "hello", "hey", "good morning", "hi there"
+      ],
+      "responses": {
+        "ar": ["أهلاً بيك! أنا مساعد توعوي عن السكر وضغط الدم. اسألني أي سؤال.", "مرحباً! اتفضل اسأل عن السكر أو ضغط الدم."],
+        "en": ["Hello! I'm an awareness assistant about diabetes and blood pressure. Ask me anything.", "Hi there! Ask me about diabetes or blood pressure."]
+      }
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "مع السلامة", "سلام", "باي", "اشوفك بعدين", "في امان الله",
+        "bye", "goodbye", "see you later", "see you", "take care"
+      ],
+      "responses": {
+        "ar": ["مع السلامة! خلي بالك من صحتك."],
+        "en": ["Goodbye! Take care of your health."]
+      }
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "شكرا", "شكرا ليك", "متشكر", "تسلم", "ميرسي",
+        "thanks", "thank you", "thanks a lot", "much appreciated", "thank you so much"
+      ],
+      "responses": {
+        "ar": ["العفو! أي وقت.", "تحت أمرك، لو عندك سؤال تاني اسأل."],
+        "en": ["You're welcome!", "Anytime! Ask me if you have another question."]
+      }
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "انت مين", "انت ايه", "اسمك ايه", "انت روبوت", "مين عملك",
+        "who are you", "what are you", "what is your name", "are you a robot", "who made you"
+      ],
+      "responses": {
+        "ar": ["أنا شات بوت توعوي عن السكر وضغط الدم، اتدرّب بـ scikit-learn كجزء من مشروع مادة الموبايل. معلوماتي عامة وليست بديلاً عن استشارة الطبيب."],
+        "en": ["I'm an awareness chatbot about diabetes and blood pressure, trained with scikit-learn as part of a mobile course project. My information is general and not a substitute for medical advice."]
+      }
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "تقدر تعمل ايه", "ساعدني", "بتعرف ايه", "اسألك عن ايه", "ايه الحاجات اللي تجاوب عليها",
+        "what can you do", "help", "what do you know", "what can i ask you", "what topics do you cover"
+      ],
+      "responses": {
+        "ar": ["أقدر أجاوب أسئلة عامة عن السكر (الأنواع، الأعراض، التشخيص، هبوط وارتفاع السكر، الأكل، المضاعفات، الوقاية) وعن ضغط الدم (المستويات، الأعراض، الأسباب، الخفض، القياس الصحيح، الحالات الخطيرة)."],
+        "en": ["I can answer general questions about diabetes (types, symptoms, diagnosis, low and high blood sugar, diet, complications, prevention) and blood pressure (ranges, symptoms, causes, lowering it, correct measurement, dangerous readings)."]
+      }
+    },
+    {
+      "tag": "what_is_diabetes",
+      "patterns": [
+        "ايه هو مرض السكر", "يعني ايه سكر", "عرفني بمرض السكر", "السكري ايه", "مرض السكر بيحصل ازاي",
+        "what is diabetes", "explain diabetes", "define diabetes", "what causes diabetes", "diabetes meaning"
+      ],
+      "responses": {
+        "ar": ["السكر (Diabetes) حالة بيفضل فيها مستوى الجلوكوز في الدم عالي، لأن الجسم مش بيفرز كفاية أنسولين أو مش بيستجيب له كويس. الأنسولين هرمون بيساعد الخلايا تستخدم الجلوكوز كطاقة. المتابعة مع الطبيب ضرورية."],
+        "en": ["Diabetes is a condition where blood glucose stays high because the body doesn't make enough insulin or doesn't respond to it well. Insulin is a hormone that helps cells use glucose for energy. Regular follow-up with a doctor is essential."]
+      }
+    },
+    {
+      "tag": "diabetes_types",
+      "patterns": [
+        "انواع السكر", "الفرق بين السكر النوع الاول والتاني", "ايه هو سكر الحمل", "سكر النوع الاول", "سكر النوع التاني",
+        "types of diabetes", "difference between type 1 and type 2 diabetes", "what is gestational diabetes", "type 1 diabetes", "type 2 diabetes"
+      ],
+      "responses": {
+        "ar": ["النوع الأول: مناعة الجسم بتهاجم الخلايا اللي بتفرز الأنسولين، والمريض بيحتاج أنسولين. النوع التاني: الأكتر انتشاراً، الجسم بيقاوم الأنسولين أو مش بيفرز كفاية، وبيرتبط بالوزن الزايد وقلة الحركة والوراثة. وفي كمان سكر الحمل اللي بيظهر أثناء الحمل."],
+        "en": ["Type 1: the immune system attacks the insulin-producing cells, so insulin is required. Type 2: the most common, where the body resists insulin or doesn't make enough, linked to excess weight, inactivity and genetics. There is also gestational diabetes, which appears during pregnancy."]
+      }
+    },
+    {
+      "tag": "diabetes_symptoms",
+      "patterns": [
+        "اعراض السكر", "علامات مرض السكر", "ازاي اعرف اني عندي سكر", "عطشان كتير وبتبول كتير", "اعراض السكر في البداية",
+        "symptoms of diabetes", "signs of diabetes", "early signs of diabetes", "what are diabetes symptoms", "frequent thirst and urination"
+      ],
+      "responses": {
+        "ar": ["من الأعراض الشائعة: عطش شديد، تبول كتير، تعب، زغللة في النظر، جوع زايد، بطء التئام الجروح، ونزول وزن من غير سبب. ساعات النوع التاني بيبقى من غير أعراض واضحة، فالتحليل الدوري مهم."],
+        "en": ["Common symptoms include intense thirst, frequent urination, tiredness, blurred vision, increased hunger, slow-healing wounds and unexplained weight loss. Type 2 diabetes can have no clear symptoms, so regular testing matters."]
+      }
+    },
+    {
+      "tag": "diabetes_diagnosis",
+      "patterns": [
+        "ازاي بيتشخص السكر", "تحليل السكر الطبيعي كام", "نسبة السكر الطبيعية", "ايه هو السكر التراكمي", "السكر الصايم الطبيعي كام",
+        "how is diabetes diagnosed", "normal blood sugar level", "what is a normal fasting glucose", "what is hba1c", "what blood sugar level means diabetes"
+      ],
+      "responses": {
+        "ar": ["بيتشخص بتحاليل: سكر صايم 126 mg/dL أو أكتر، أو سكر تراكمي (HbA1c) 6.5% أو أكتر، أو سكر بعد ساعتين من تحميل الجلوكوز 200 أو أكتر، أو سكر عشوائي 200 أو أكتر مع أعراض. الطبيعي: سكر صايم أقل من 100 وHbA1c أقل من 5.7%. غالباً التشخيص بيتأكد بتحليل تاني، والطبيب هو اللي يقرر."],
+        "en": ["Diabetes is diagnosed by tests: fasting glucose of 126 mg/dL or higher, HbA1c of 6.5% or higher, a 2-hour glucose of 200 or higher after a glucose load, or a random glucose of 200 or higher with symptoms. Normal is a fasting glucose below 100 and HbA1c below 5.7%. The result is usually confirmed with a repeat test, and the doctor makes the final call."]
+      }
+    },
+    {
+      "tag": "prediabetes",
+      "patterns": [
+        "ايه هو ما قبل السكر", "مرحلة ما قبل السكر", "سكر حدي", "هل ما قبل السكر بيتعالج", "ممكن اتفادى السكر لو عندي ما قبل السكر",
+        "what is prediabetes", "prediabetes meaning", "borderline diabetes", "can prediabetes be reversed", "prediabetes range"
+      ],
+      "responses": {
+        "ar": ["ما قبل السكر معناه إن السكر أعلى من الطبيعي لكن لسه مش في مستوى التشخيص: سكر صايم من 100 لـ 125 mg/dL، أو HbA1c من 5.7% لـ 6.4%. تغيير نمط الحياة (نزول وزن، حركة، أكل صحي) بيقلل خطر التحول لسكر، ولازم متابعة دورية مع الطبيب."],
+        "en": ["Prediabetes means blood sugar is higher than normal but not yet in the diabetes range: fasting glucose of 100 to 125 mg/dL, or HbA1c of 5.7% to 6.4%. Lifestyle changes (weight loss, activity, healthy eating) lower the risk of progressing to diabetes, and regular checkups are needed."]
+      }
+    },
+    {
+      "tag": "hypoglycemia",
+      "patterns": [
+        "هبوط السكر", "ايه اعمل لو السكر وطي", "اعراض انخفاض السكر", "السكر نزل عندي ايه الحل", "علاج نقص السكر",
+        "low blood sugar", "what to do for hypoglycemia", "symptoms of low blood sugar", "my sugar dropped what should i do", "how to treat hypoglycemia"
+      ],
+      "responses": {
+        "ar": ["هبوط السكر هو لما يقل عن 70 mg/dL، وأعراضه رعشة وعرق وجوع ودوخة وتشوش. لو الشخص واعي اتبع قاعدة 15-15: خد 15 جرام سكريات سريعة (نصف كوب عصير أو مشروب غازي عادي غير دايت، أو معلقة سكر أو عسل)، استنى 15 دقيقة وقيس تاني، وكرر لو لسه أقل من 70، وبعدها كُل وجبة خفيفة. لو الشخص مش واعي أو مش قادر يبلع، اتصل بالإسعاف 123 ومتديهوش حاجة بالفم. الأطفال بيحتاجوا كمية أقل، اسأل الطبيب."],
+        "en": ["Low blood sugar means below 70 mg/dL, with symptoms such as shaking, sweating, hunger, dizziness and confusion. If the person is awake, use the 15-15 rule: have 15 grams of fast sugar (half a cup of juice or regular soda, or a spoon of sugar or honey), wait 15 minutes, recheck, repeat if still below 70, then eat a snack. If the person is unconscious or can't swallow, call the ambulance (123 in Egypt) and give nothing by mouth. Children need less, so ask the doctor."]
+      }
+    },
+    {
+      "tag": "high_blood_sugar",
+      "patterns": [
+        "ارتفاع السكر", "السكر عالي عندي", "ايه اعمل لو السكر طلع", "اعراض ارتفاع السكر في الدم", "سكر عالي ايه الحل",
+        "high blood sugar", "what to do if blood sugar is high", "hyperglycemia", "my blood sugar is high", "symptoms of high blood sugar"
+      ],
+      "responses": {
+        "ar": ["ارتفاع السكر ممكن يسبب عطش وتبول كتير وتعب وزغللة. اتبع خطة طبيبك واشرب مية وراجعه لو الأرقام بتفضل عالية. لو معاك قيء أو ألم في البطن أو نفس سريع أو ارتباك أو نعاس شديد، اتجه للطوارئ فوراً أو اتصل بـ 123 لأن ده ممكن يكون حالة خطيرة."],
+        "en": ["High blood sugar can cause thirst, frequent urination, tiredness and blurred vision. Follow your doctor's plan, drink water, and contact your doctor if readings stay high. If you have vomiting, stomach pain, fast breathing, confusion or severe drowsiness, go to the emergency room or call 123 right away, as it may be serious."]
+      }
+    },
+    {
+      "tag": "diabetes_diet",
+      "patterns": [
+        "ايه الاكل المناسب لمريض السكر", "اكل مريض السكر", "ممنوعات مريض السكر", "ينفع اكل فاكهة وانا سكر", "نظام غذائي للسكر",
+        "diabetes diet", "what can a diabetic eat", "foods to avoid with diabetes", "can diabetics eat fruit", "healthy eating for diabetes"
+      ],
+      "responses": {
+        "ar": ["مفيش نظام واحد يناسب الكل، لكن القواعد العامة: قلل السكريات المضافة والمشروبات المحلاة والمعجنات، اختار حبوب كاملة (خبز أسمر، شوفان، بقوليات)، زوّد الخضار والبروتين الصحي، ووزّع الوجبات على اليوم. أخصائي التغذية أو الطبيب هيحدد لك نظام يناسب حالتك وأدويتك."],
+        "en": ["There is no single diet for everyone, but general rules apply: cut added sugar, sweetened drinks and pastries, choose whole grains (brown bread, oats, legumes), eat more vegetables and healthy protein, and spread meals through the day. A dietitian or doctor can tailor a plan to your condition and medication."]
+      }
+    },
+    {
+      "tag": "diabetes_complications",
+      "patterns": [
+        "مضاعفات السكر", "خطورة مرض السكر", "السكر بيأثر على ايه", "السكر والكلى", "السكر والعين",
+        "diabetes complications", "dangers of diabetes", "what does diabetes damage", "diabetes and kidney disease", "diabetes and eye problems"
+      ],
+      "responses": {
+        "ar": ["لو السكر فضل عالي لفترة طويلة ممكن يضر الأعصاب والكلى والعين والقلب والأوعية الدموية والقدم. التحكم في السكر والضغط والكوليسترول والفحص الدوري بيقللوا الخطر بشكل كبير."],
+        "en": ["If blood sugar stays high for a long time it can damage the nerves, kidneys, eyes, heart, blood vessels and feet. Controlling blood sugar, blood pressure and cholesterol, plus regular checkups, greatly reduces the risk."]
+      }
+    },
+    {
+      "tag": "diabetes_prevention",
+      "patterns": [
+        "ازاي اتجنب السكر", "الوقاية من السكر", "ازاي امنع الاصابة بالسكر", "رياضة لمرضى السكر", "ازاي اقلل خطر السكر",
+        "how to prevent diabetes", "diabetes prevention", "reduce risk of type 2 diabetes", "exercise for diabetes", "how can i avoid getting diabetes"
+      ],
+      "responses": {
+        "ar": ["لتقليل خطر السكر النوع التاني: حافظ على وزن صحي، اتحرك (حوالي 150 دقيقة نشاط معتدل في الأسبوع على الأقل)، كُل أكل صحي، بلاش تدخين، وافحص سكرك دورياً لو عندك عوامل خطر زي الوراثة أو الوزن الزايد. النوع الأول مفيش طريقة معروفة للوقاية منه."],
+        "en": ["To lower the risk of type 2 diabetes: keep a healthy weight, stay active (at least about 150 minutes of moderate activity per week), eat healthily, avoid smoking, and get tested regularly if you have risk factors such as family history or excess weight. There is no known way to prevent type 1."]
+      }
+    },
+    {
+      "tag": "what_is_hypertension",
+      "patterns": [
+        "ايه هو ضغط الدم المرتفع", "يعني ايه ضغط عالي", "عرفني بارتفاع الضغط", "ضغط الدم ده ايه", "مرض الضغط ايه",
+        "what is hypertension", "what is high blood pressure", "explain high blood pressure", "hypertension meaning", "what is blood pressure"
+      ],
+      "responses": {
+        "ar": ["ضغط الدم المرتفع (Hypertension) هو لما قوة الدم على جدران الشرايين تفضل عالية. غالباً بيبقى من غير أعراض، وبيزود خطر الجلطات والسكتة الدماغية وأمراض القلب والكلى. بيتشخص بقياسات متكررة عند الطبيب أو في البيت."],
+        "en": ["High blood pressure (hypertension) means the force of blood against the artery walls stays high. It often has no symptoms and raises the risk of heart attack, stroke, heart and kidney disease. It is diagnosed by repeated measurements at the clinic or at home."]
+      }
+    },
+    {
+      "tag": "bp_ranges",
+      "patterns": [
+        "ضغط الدم الطبيعي كام", "ايه هي مستويات الضغط", "الضغط الطبيعي", "القراءة الطبيعية للضغط", "مراحل ارتفاع الضغط",
+        "normal blood pressure", "blood pressure ranges", "what is a normal blood pressure reading", "blood pressure categories", "stages of hypertension"
+      ],
+      "responses": {
+        "ar": ["حسب إرشادات AHA/ACC للبالغين: الطبيعي أقل من 120/80. مرتفع قليلاً: من 120 لـ 129 والانبساطي أقل من 80. المرحلة الأولى: 130 لـ 139 أو 80 لـ 89. المرحلة التانية: 140/90 أو أكتر. التصنيف بيتحدد بالرقم الأعلى منهم. بعض الهيئات بتستخدم حدود مختلفة شوية، والطبيب هو اللي يفسر قراءاتك."],
+        "en": ["According to AHA/ACC guidelines for adults: normal is below 120/80. Elevated: 120 to 129 with diastolic below 80. Stage 1: 130 to 139 or 80 to 89. Stage 2: 140/90 or higher. The category follows the higher of the two numbers. Some organizations use slightly different cutoffs, and your doctor will interpret your readings."]
+      }
+    },
+    {
+      "tag": "bp_symptoms",
+      "patterns": [
+        "اعراض ارتفاع الضغط", "علامات الضغط العالي", "هل الضغط العالي ليه اعراض", "صداع ودوخة من الضغط", "ازاي اعرف ان ضغطي عالي",
+        "symptoms of high blood pressure", "signs of hypertension", "does high blood pressure cause symptoms", "headache and dizziness from blood pressure", "how do i know if my blood pressure is high"
+      ],
+      "responses": {
+        "ar": ["في الغالب مفيش أعراض. مع الارتفاع الشديد ممكن يحصل صداع ودوخة ونزيف أنف وتشوش في النظر أو ضيق نفس. الأعراض مش مؤشر موثوق، الطريقة المؤكدة الوحيدة هي قياس الضغط."],
+        "en": ["Usually there are no symptoms. With very high readings you may get headache, dizziness, nosebleeds, blurred vision or shortness of breath. Symptoms are not a reliable sign; the only sure way to know is to measure your blood pressure."]
+      }
+    },
+    {
+      "tag": "bp_risk_factors",
+      "patterns": [
+        "اسباب الضغط العالي", "عوامل خطر الضغط", "ليه بيحصل ارتفاع الضغط", "الوراثة والضغط", "ايه اللي بيعلي الضغط",
+        "causes of high blood pressure", "risk factors for hypertension", "why do people get high blood pressure", "is hypertension hereditary", "what raises blood pressure"
+      ],
+      "responses": {
+        "ar": ["من عوامل الخطر: السن، الوراثة، الوزن الزايد، قلة الحركة، الملح الكتير، التدخين، الكحول، التوتر، والسكر وأمراض الكلى. بعضها ما ينفعش يتغير (السن والوراثة) وبعضها ينفع (الوزن والملح والحركة)."],
+        "en": ["Risk factors include age, family history, excess weight, inactivity, too much salt, smoking, alcohol, stress, diabetes and kidney disease. Some can't be changed (age, genetics) and some can (weight, salt, activity)."]
+      }
+    },
+    {
+      "tag": "bp_lower",
+      "patterns": [
+        "ازاي اخفض الضغط", "علاج الضغط العالي طبيعيا", "نصايح لخفض الضغط", "الملح والضغط", "رياضة لمريض الضغط",
+        "how to lower blood pressure", "lower blood pressure naturally", "tips to reduce hypertension", "salt and blood pressure", "exercise for high blood pressure"
+      ],
+      "responses": {
+        "ar": ["تغييرات نمط الحياة بتخفض الضغط: قلل الملح (منظمة الصحة العالمية بتوصي بأقل من 5 جرام ملح في اليوم)، كُل خضار وفاكهة وأكل قليل الدهون المشبعة (نظام DASH)، اتحرك بانتظام، نزّل الوزن لو زايد، قلل الكحول، وبلاش تدخين. لو الطبيب كتبلك علاج كمّل عليه ومتوقفوش من نفسك."],
+        "en": ["Lifestyle changes lower blood pressure: cut salt (the WHO recommends under 5 grams of salt per day), eat vegetables, fruit and low saturated fat foods (DASH diet), be active regularly, lose weight if needed, limit alcohol and avoid smoking. If your doctor prescribed medication, keep taking it and don't stop on your own."]
+      }
+    },
+    {
+      "tag": "bp_measure",
+      "patterns": [
+        "ازاي اقيس الضغط صح", "طريقة قياس الضغط", "قياس الضغط في البيت", "افضل وقت لقياس الضغط", "ليه قراءات الضغط بتختلف",
+        "how to measure blood pressure correctly", "blood pressure measurement technique", "measure blood pressure at home", "best time to check blood pressure", "why do my blood pressure readings vary"
+      ],
+      "responses": {
+        "ar": ["اقعد مرتاح 5 دقايق، ضهرك مسنود ورجليك على الأرض من غير ما تتشابك، وذراعك مسنود على مستوى القلب. بلاش قهوة أو تدخين أو مجهود قبلها بـ 30 دقيقة. استخدم كُم مناسب لحجم دراعك، وخد قراءتين أو تلاتة بينهم دقيقة واحسب المتوسط. القراءات بتختلف طبيعي من وقت للتاني."],
+        "en": ["Sit comfortably for 5 minutes with your back supported, feet flat and uncrossed, and your arm resting at heart level. Avoid coffee, smoking and exercise for 30 minutes before. Use a cuff that fits your arm, take two or three readings a minute apart and average them. Readings naturally vary from time to time."]
+      }
+    },
+    {
+      "tag": "bp_severe_reading",
+      "patterns": [
+        "ضغطي 180 على 120", "ضغطي عالي جدا", "ارتفاع الضغط الشديد", "ازمة ارتفاع الضغط", "قراءة الضغط خطيرة",
+        "my blood pressure is 180 over 120", "very high blood pressure", "hypertensive crisis", "dangerously high blood pressure", "severe high blood pressure reading"
+      ],
+      "responses": {
+        "ar": ["لو القراءة أعلى من 180 للانقباضي و/أو 120 للانبساطي: اقعد وارتاح وأعد القياس بعد دقايق. لو لسه عالية من غير أعراض كلم طبيبك فوراً. ولو معاك ألم في الصدر أو ضيق نفس أو ضعف أو تنميل أو صعوبة في الكلام أو تغير في النظر، اتصل بالإسعاف 123 فوراً."],
+        "en": ["If the reading is above 180 systolic and/or 120 diastolic: sit and rest, then recheck after a few minutes. If it is still high without symptoms, contact your doctor right away. If you have chest pain, shortness of breath, weakness, numbness, trouble speaking or vision changes, call the ambulance (123 in Egypt) immediately."]
+      }
+    },
+    {
+      "tag": "low_blood_pressure",
+      "patterns": [
+        "هبوط الضغط", "ضغطي واطي", "اعراض الضغط المنخفض", "ليه ضغطي واطي", "دوخة من هبوط الضغط",
+        "low blood pressure", "hypotension", "symptoms of low blood pressure", "why is my blood pressure low", "dizzy from low blood pressure"
+      ],
+      "responses": {
+        "ar": ["الضغط المنخفض (غالباً أقل من 90/60) ممكن يسبب دوخة وتعب وإغماء. ممكن يكون طبيعي عند البعض، وممكن يكون بسبب جفاف أو أدوية أو أمراض. لو الأعراض متكررة أو شديدة راجع الطبيب، ولو حصل إغماء أو ألم في الصدر اتصل بالإسعاف."],
+        "en": ["Low blood pressure (often below 90/60) can cause dizziness, tiredness and fainting. It can be normal for some people, or caused by dehydration, medication or illness. See a doctor if symptoms are frequent or severe, and call the ambulance if you faint or have chest pain."]
+      }
+    },
+    {
+      "tag": "medication_advice",
+      "patterns": [
+        "اخد كام وحدة انسولين", "ينفع اوقف دوا السكر", "جرعة دوا الضغط كام", "ينفع اوقف دوا الضغط", "اغير الدوا من غير دكتور",
+        "what dose of insulin should i take", "can i stop my diabetes medication", "blood pressure medicine dose", "can i stop my blood pressure pills", "can i change my medication without a doctor"
+      ],
+      "responses": {
+        "ar": ["مقدرش أحدد جرعات أدوية ولا أنصحك تغيّر أو توقف علاجك، لأن ده بيتحدد حسب حالتك. اسأل طبيبك أو الصيدلي، ومتوقفش دواء الضغط أو السكر من نفسك."],
+        "en": ["I can't set medication doses or advise you to change or stop your treatment, as that depends on your condition. Ask your doctor or pharmacist, and don't stop your blood pressure or diabetes medication on your own."]
+      }
+    },
+    {
+      "tag": "personal_diagnosis",
+      "patterns": [
+        "هل انا مريض سكر", "هل عندي ضغط", "شخصلي حالتي", "عندي السكر ولا لأ", "اعراضي كذا ممكن يكون سكر",
+        "do i have diabetes", "do i have high blood pressure", "diagnose me", "am i diabetic", "my symptoms suggest diabetes what is it"
+      ],
+      "responses": {
+        "ar": ["مقدرش أشخّص حالتك. التشخيص بيحتاج تحاليل وطبيب. لو عندك أعراض أو عوامل خطر، اعمل تحليل سكر صايم أو سكر تراكمي وقيس الضغط وراجع الطبيب."],
+        "en": ["I can't diagnose your condition. Diagnosis needs tests and a doctor. If you have symptoms or risk factors, get a fasting glucose or HbA1c test, have your blood pressure checked and see a doctor."]
+      }
+    },
+    {
+      "tag": "emergency_signs",
+      "patterns": [
+        "امتى اروح الطوارئ", "علامات الخطر للسكر", "علامات الجلطة", "ايه حالات الطوارئ", "ألم في الصدر وضغط عالي",
+        "when should i go to the emergency room", "emergency signs for diabetes", "signs of a stroke", "what are medical emergencies", "chest pain and high blood pressure"
+      ],
+      "responses": {
+        "ar": ["اتصل بالإسعاف 123 أو روح أقرب طوارئ فوراً لو حصل: ألم أو ضغط في الصدر، ضيق نفس شديد، ضعف أو تنميل في جزء من الوجه أو الدراع أو الرجل، صعوبة في الكلام، فقدان وعي أو ارتباك شديد، تشنجات، هبوط سكر مع عدم القدرة على البلع أو الوعي، أو ارتفاع سكر مع قيء وتنفس سريع."],
+        "en": ["Call the ambulance (123 in Egypt) or go to the nearest emergency room immediately if you have: chest pain or pressure, severe shortness of breath, weakness or numbness in part of the face, arm or leg, trouble speaking, loss of consciousness or severe confusion, seizures, low blood sugar with inability to swallow or stay awake, or high blood sugar with vomiting and fast breathing."]
+      }
+    }
+  ]
+}

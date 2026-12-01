@@ -1,0 +1,28 @@
+{
+  "in_scope": [
+    {"q": "what is gestational diabetes and who gets it", "expect": ["gestational"]},
+    {"q": "how do doctors find out if someone has prediabetes", "expect": ["prediabet"]},
+    {"q": "what are the signs of diabetes insipidus", "expect": ["insipidus"]},
+    {"q": "can diabetes damage my nerves", "expect": ["neuropath"]},
+    {"q": "what foods should i avoid if i have diabetes", "expect": ["diet"]},
+    {"q": "why does my blood pressure drop when i stand up", "expect": ["orthostatic"]},
+    {"q": "what is hypertension in pregnancy", "expect": ["pregnancy"]},
+    {"q": "how common is type 1 diabetes in children", "expect": ["type 1"]},
+    {"q": "what should someone do when blood sugar gets too low", "expect": ["hypoglycemia"]},
+    {"q": "how can i lower my risk of type 2 diabetes", "expect": ["risk", "diabet"]},
+    {"q": "what happens to the feet in diabetes", "expect": ["foot"]},
+    {"q": "what are the long term problems of diabetes", "expect": ["diabet", "problem"]},
+    {"q": "what is the first sign of high blood pressure", "expect": ["high blood pressure", "symptom"]},
+    {"q": "what is insulin and why does the body need it", "expect": ["insulin"]}
+  ],
+  "out_of_scope": [
+    "how much does an insulin syringe cost",
+    "how many calories are in a plate of rice",
+    "what is the best exercise app",
+    "how do i treat a sore throat",
+    "what is the capital of japan",
+    "can you recommend a pharmacy near me",
+    "what are the symptoms of anemia",
+    "is sugar free chocolate healthy"
+  ]
+}
